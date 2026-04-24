@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply – Hot Beans Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">🔥 Hot Beans Web</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="team.html">Our Team</a></li>
+      <li><a href="jobs.html">Jobs</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="apply.html" class="nav-cta active">Apply Now</a></li>
+    </ul>
+    <button class="burger" aria-label="Toggle menu" onclick="toggleMenu()">&#9776;</button>
+  </nav>
+
+  <div class="page-hero page-hero--short">
+    <div class="container">
+      <span class="label">Join the Team</span>
+      <h1>Apply to Hot Beans Web</h1>
+      <p>Fill in the form below and we'll be in touch within 3 working days.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container form-container">
+
+      <div class="form-intro">
+        <p>We review every application personally. There are no automated rejections here — a real human reads your form. Make sure your portfolio URL is up to date, as that's the first thing we look at.</p>
+      </div>
+
+      <div id="form-success" class="form-success hidden">
+        <div class="success-icon">✅</div>
+        <h2>Application Received!</h2>
+        <p>Thanks for applying to Hot Beans Web. We'll review your application and be in touch within 3 working days.</p>
+        <a href="index.html" class="btn btn-primary">Back to Home</a>
+      </div>
+
+      <form id="apply-form" class="apply-form" novalidate>
+
+        <fieldset>
+          <legend>Personal Details</legend>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="first-name">First Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="first-name" name="first-name" placeholder="e.g. Alex" required />
+              <span class="field-error" id="err-first-name"></span>
+            </div>
+            <div class="form-group">
+              <label for="last-name">Last Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="last-name" name="last-name" placeholder="e.g. Johnson" required />
+              <span class="field-error" id="err-last-name"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <span class="field-error" id="err-email"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="07700 000000" />
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Role &amp; Experience</legend>
+          <div class="form-group">
+            <label for="role">Role Applying For <span aria-hidden="true">*</span></label>
+            <select id="role" name="role" required>
+              <option value="">-- Select a role --</option>
+              <option value="frontend">Junior Front-End Developer</option>
+              <option value="fullstack">Trainee Full-Stack Developer</option>
+              <option value="speculative">Speculative / General Application</option>
+            </select>
+            <span class="field-error" id="err-role"></span>
+          </div>
+          <div class="form-group">
+            <label for="portfolio">Portfolio / GitHub URL <span aria-hidden="true">*</span></label>
+            <input type="url" id="portfolio" name="portfolio" placeholder="https://github.com/yourusername" required />
+            <span class="field-error" id="err-portfolio"></span>
+          </div>
+          <div class="form-group">
+            <label for="qualifications">Relevant Qualifications <span aria-hidden="true">*</span></label>
+            <textarea id="qualifications" name="qualifications" rows="3" placeholder="e.g. BTEC Level 3 IT, freeCodeCamp Responsive Web Design Certification, 16-week bootcamp at..." required></textarea>
+            <span class="field-error" id="err-qualifications"></span>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Skills</legend>
+          <p class="fieldset-desc">Select all the technologies you are comfortable working with:</p>
+          <div class="checkboxes-grid">
+            <label class="checkbox-label"><input type="checkbox" name="skills" value="html5" /> HTML5</label>
+            <label class="checkbox-label"><input type="checkbox" name="skills" value="css3" /> CSS3</label>
+            <label class="checkbox-label"><input type="checkbox" name="skills" value="javascript" /> JavaScript</label>
+            <label class="checkbox-label"><input type="checkbox" name="skills" value="react" /> React</label>
+            <label class="checkbox-label"><input type="checkbox" name="skills" value="nodejs" /> Node.js</label>
+            <label class="checkbox-label"><input type="checkbox" name="skills" value="php" /> PHP</label>
+            <label class="checkbox-label"><input type="checkbox" name="skills" value="sql" /> SQL / MySQL</label>
+            <label class="checkbox-label"><input type="checkbox" name="skills" value="git" /> Git / GitHub</label>
+            <label class="checkbox-label"><input type="checkbox" name="skills" value="figma" /> Figma / Design</label>
+            <label class="checkbox-label"><input type="checkbox" name="skills" value="responsive" /> Responsive Design</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>About You</legend>
+          <div class="form-group">
+            <label for="why">Why do you want to join Hot Beans Web? <span aria-hidden="true">*</span></label>
+            <textarea id="why" name="why" rows="4" placeholder="Tell us what excites you about this opportunity and what you'd bring to the team..." required></textarea>
+            <span class="field-error" id="err-why"></span>
+          </div>
+          <div class="form-group">
+            <label for="project">Describe a web project you're proud of</label>
+            <textarea id="project" name="project" rows="3" placeholder="Walk us through something you've built — what it does, how you built it, what you learned..."></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="availability">Availability to Start <span aria-hidden="true">*</span></label>
+              <select id="availability" name="availability" required>
+                <option value="">-- Select --</option>
+                <option value="immediate">Immediately</option>
+                <option value="2weeks">2 weeks notice</option>
+                <option value="1month">1 month notice</option>
+                <option value="other">Other (specify in cover letter)</option>
+              </select>
+              <span class="field-error" id="err-availability"></span>
+            </div>
+            <div class="form-group">
+              <label for="hear">How did you hear about us?</label>
+              <select id="hear" name="hear">
+                <option value="">-- Select --</option>
+                <option value="website">Company Website</option>
+                <option value="linkedin">LinkedIn</option>
+                <option value="referral">Referral</option>
+                <option value="job-board">Job Board</option>
+                <option value="course">From a Course / Tutor</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="form-group consent-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="consent" name="consent" required />
+            I confirm that the information I have provided is accurate and I consent to Hot Beans Web storing my data for recruitment purposes. <span aria-hidden="true">*</span>
+          </label>
+          <span class="field-error" id="err-consent"></span>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-lg">Submit Application →</button>
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Hot Beans Web. All rights reserved.</span>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="team.html">Team</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="courses.html">Courses</a>
+        <a href="apply.html">Apply</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

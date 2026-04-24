@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses – Hot Beans Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">🔥 Hot Beans Web</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="team.html">Our Team</a></li>
+      <li><a href="jobs.html">Jobs</a></li>
+      <li><a href="courses.html" class="active">Courses</a></li>
+      <li><a href="apply.html" class="nav-cta">Apply Now</a></li>
+    </ul>
+    <button class="burger" aria-label="Toggle menu" onclick="toggleMenu()">&#9776;</button>
+  </nav>
+
+  <div class="page-hero page-hero--short">
+    <div class="container">
+      <span class="label">Get Qualified</span>
+      <h1>Recommended Courses</h1>
+      <p>The qualifications and resources our team have used to launch their careers.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <p class="intro-text">Whether you're starting from scratch or levelling up, these are the courses and certifications we see most in successful applicants. All of them are recognised when reviewing your application.</p>
+
+      <div class="courses-grid">
+
+        <!-- Free / Self-Study -->
+        <div class="course-group">
+          <h2 class="course-group-title">📚 Free &amp; Self-Study</h2>
+          <div class="course-cards">
+            <a href="https://www.w3schools.com" target="_blank" rel="noopener" class="course-card">
+              <div class="course-logo course-logo--orange">W3</div>
+              <div class="course-info">
+                <h3>W3Schools</h3>
+                <p>The go-to reference for HTML, CSS, JavaScript, and more. Excellent for learning fundamentals at your own pace with built-in try-it editors.</p>
+                <span class="course-tag">HTML • CSS • JS • PHP • SQL</span>
+              </div>
+              <span class="course-link-arrow">→</span>
+            </a>
+            <a href="https://www.freecodecamp.org" target="_blank" rel="noopener" class="course-card">
+              <div class="course-logo course-logo--navy">fCC</div>
+              <div class="course-info">
+                <h3>freeCodeCamp</h3>
+                <p>Free, project-based certifications in responsive web design, JavaScript algorithms, front-end libraries, and more. Highly respected in the industry.</p>
+                <span class="course-tag">Free • Certifications • Project-Based</span>
+              </div>
+              <span class="course-link-arrow">→</span>
+            </a>
+            <a href="https://developer.mozilla.org/en-US/docs/Learn" target="_blank" rel="noopener" class="course-card">
+              <div class="course-logo course-logo--purple">MDN</div>
+              <div class="course-info">
+                <h3>MDN Web Docs – Learn</h3>
+                <p>Mozilla's official learning pathway. Thorough, accurate, and written by the people who define web standards. Great for deeper understanding.</p>
+                <span class="course-tag">Free • HTML5 • CSS3 • JavaScript</span>
+              </div>
+              <span class="course-link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Paid / Accredited -->
+        <div class="course-group">
+          <h2 class="course-group-title">🎓 Paid &amp; Accredited</h2>
+          <div class="course-cards">
+            <a href="https://www.codecademy.com" target="_blank" rel="noopener" class="course-card">
+              <div class="course-logo course-logo--teal">CC</div>
+              <div class="course-info">
+                <h3>Codecademy Pro</h3>
+                <p>Structured learning paths for front-end, full-stack, and back-end development. Interactive, beginner-friendly, and widely recommended by our team.</p>
+                <span class="course-tag">~£16/mo • Structured • Certificates</span>
+              </div>
+              <span class="course-link-arrow">→</span>
+            </a>
+            <a href="https://www.udemy.com" target="_blank" rel="noopener" class="course-card">
+              <div class="course-logo course-logo--red">Ud</div>
+              <div class="course-info">
+                <h3>Udemy</h3>
+                <p>Huge library of web development courses. Look for "The Web Developer Bootcamp" by Colt Steele — it's the most popular course among our junior devs.</p>
+                <span class="course-tag">From ~£14 • Lifetime Access • Certificates</span>
+              </div>
+              <span class="course-link-arrow">→</span>
+            </a>
+            <a href="https://www.coursera.org" target="_blank" rel="noopener" class="course-card">
+              <div class="course-logo course-logo--blue">Co</div>
+              <div class="course-info">
+                <h3>Coursera</h3>
+                <p>University-backed courses and Professional Certificates (including Google's). Financial aid is available. Great for structured, academic-style learning.</p>
+                <span class="course-tag">Free Audit • Certificates • University-Backed</span>
+              </div>
+              <span class="course-link-arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Tools to Practice With -->
+        <div class="course-group">
+          <h2 class="course-group-title">🛠 Tools to Practice With</h2>
+          <div class="course-cards course-cards--row">
+            <a href="https://jsfiddle.net" target="_blank" rel="noopener" class="tool-card">
+              <strong>JSFiddle</strong>
+              <span>Live browser-based HTML/CSS/JS editor. Perfect for experimenting.</span>
+            </a>
+            <a href="https://codepen.io" target="_blank" rel="noopener" class="tool-card">
+              <strong>CodePen</strong>
+              <span>Build, share and discover front-end snippets and projects.</span>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener" class="tool-card">
+              <strong>GitHub</strong>
+              <span>Host your projects and build a portfolio. Essential for any developer.</span>
+            </a>
+            <a href="https://notepad-plus-plus.org" target="_blank" rel="noopener" class="tool-card">
+              <strong>Notepad++</strong>
+              <span>Lightweight code editor. Great for getting started with HTML files locally.</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="container">
+      <h2>Already qualified?</h2>
+      <p>If you've completed any of these courses or hold a relevant qualification, we'd love to hear from you.</p>
+      <a href="apply.html" class="btn btn-primary">Apply Now</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Hot Beans Web. All rights reserved.</span>
+      <nav class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="team.html">Team</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="courses.html">Courses</a>
+        <a href="apply.html">Apply</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
